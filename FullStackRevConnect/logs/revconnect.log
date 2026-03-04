@@ -1,0 +1,261 @@
+2026-03-05 01:05:21 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-05 01:05:21 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-05 01:05:24 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 18440 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:05:24 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:05:27 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:05:27 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 01:05:27 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-05 01:05:27 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 01:05:28 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-05 01:05:29 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3aecb1f0
+2026-03-05 01:05:29 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-05 01:05:29 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 01:05:32 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-05 01:05:33 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4bee5917, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@617a9796, org.springframework.security.web.context.SecurityContextHolderFilter@64e04da1, org.springframework.security.web.header.HeaderWriterFilter@f3a17c5, org.springframework.web.filter.CorsFilter@11b44acd, org.springframework.security.web.authentication.logout.LogoutFilter@1ab78826, org.example.fullstackrevconnect.common.security.JwtFilter@671995c8, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3adcfa, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@63aad080, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@31ce7f6a, org.springframework.security.web.access.ExceptionTranslationFilter@37707bd8, org.springframework.security.web.access.intercept.AuthorizationFilter@4506b71b]
+2026-03-05 01:05:33 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:05:33 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Started FullStackRevConnectApplication in 9.996 seconds (process running for 10.74)
+2026-03-05 01:05:46 [Thread-5] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:05:46 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-05 01:05:46 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-05 01:05:46 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 18440 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:05:46 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:05:47 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:05:47 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 01:05:47 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-05 01:05:47 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 01:05:47 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-03-05 01:05:47 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4d06e289
+2026-03-05 01:05:47 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-03-05 01:05:47 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 01:05:47 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-05 01:05:47 [restartedMain] WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 6cd5ab49-3f4c-4022-bb32-8cb8f985aad4
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-05 01:05:47 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@17a9b841, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2637eb6a, org.springframework.security.web.context.SecurityContextHolderFilter@117c2d20, org.springframework.security.web.header.HeaderWriterFilter@22fe83ee, org.springframework.web.filter.CorsFilter@3f2eac6c, org.springframework.security.web.csrf.CsrfFilter@ab7fb0f, org.springframework.security.web.authentication.logout.LogoutFilter@60bace5b, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@7a18ebb2, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@1876a721, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@7d5ae720, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@41a072c3, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@24a6d383, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4e41bcf4, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@27eb237a, org.springframework.security.web.access.ExceptionTranslationFilter@4fdce05, org.springframework.security.web.access.intercept.AuthorizationFilter@12948265]
+2026-03-05 01:05:47 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:05:47 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Started FullStackRevConnectApplication in 0.81 seconds (process running for 24.339)
+2026-03-05 01:05:51 [Thread-7] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:05:51 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-03-05 01:05:51 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-03-05 01:05:51 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 18440 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:05:51 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:05:52 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:05:52 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 01:05:52 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-05 01:05:52 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 01:05:52 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Starting...
+2026-03-05 01:05:52 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@61a0246a
+2026-03-05 01:05:52 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Start completed.
+2026-03-05 01:05:52 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 01:05:53 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-05 01:05:53 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1187331e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@34cac6e1, org.springframework.security.web.context.SecurityContextHolderFilter@3ee9c46, org.springframework.security.web.header.HeaderWriterFilter@45110103, org.springframework.web.filter.CorsFilter@60e18e8e, org.springframework.security.web.authentication.logout.LogoutFilter@31128f40, org.example.fullstackrevconnect.common.security.JwtFilter@741faff3, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@978925f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@bbd261a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2d9f342a, org.springframework.security.web.access.ExceptionTranslationFilter@3f57b218, org.springframework.security.web.access.intercept.AuthorizationFilter@1e5a6d3d]
+2026-03-05 01:05:54 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:05:54 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Started FullStackRevConnectApplication in 2.873 seconds (process running for 31.194)
+2026-03-05 01:06:36 [Thread-11] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:06:36 [Thread-11] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown initiated...
+2026-03-05 01:06:36 [Thread-11] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown completed.
+2026-03-05 01:06:36 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 18440 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:06:36 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:06:36 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.NullPointerException: Cannot read field "generatedClass" because "data" is null
+2026-03-05 01:06:36 [restartedMain] ERROR o.s.boot.SpringApplication - Application run failed
+java.lang.NullPointerException: Cannot read field "generatedClass" because "data" is null
+	at org.springframework.cglib.proxy.Enhancer.nextInstance(Enhancer.java:783)
+	at org.springframework.cglib.core.AbstractClassGenerator.create(AbstractClassGenerator.java:321)
+	at org.springframework.cglib.proxy.Enhancer.createHelper(Enhancer.java:562)
+	at org.springframework.cglib.proxy.Enhancer.createClass(Enhancer.java:407)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.createClass(ConfigurationClassEnhancer.java:138)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.enhance(ConfigurationClassEnhancer.java:109)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.enhanceConfigurationClasses(ConfigurationClassPostProcessor.java:533)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanFactory(ConfigurationClassPostProcessor.java:310)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:363)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:153)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:788)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:606)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
+	at org.example.fullstackrevconnect.FullStackRevConnectApplication.main(FullStackRevConnectApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+2026-03-05 01:06:40 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 18440 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:06:40 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:06:41 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:06:41 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 01:06:41 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-05 01:06:41 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 01:06:42 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Starting...
+2026-03-05 01:06:42 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@679b4c12
+2026-03-05 01:06:42 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Start completed.
+2026-03-05 01:06:42 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 01:06:43 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-05 01:06:44 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@33fbd866, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@304e67ed, org.springframework.security.web.context.SecurityContextHolderFilter@6984114f, org.springframework.security.web.header.HeaderWriterFilter@1b1bc895, org.springframework.web.filter.CorsFilter@4a0143b4, org.springframework.security.web.authentication.logout.LogoutFilter@4d09d7fb, org.example.fullstackrevconnect.common.security.JwtFilter@1df64aa1, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@59e679c4, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4154878b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@385623c2, org.springframework.security.web.access.ExceptionTranslationFilter@21572fbc, org.springframework.security.web.access.intercept.AuthorizationFilter@42460c6a]
+2026-03-05 01:06:44 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:06:44 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Started FullStackRevConnectApplication in 3.927 seconds (process running for 81.633)
+2026-03-05 01:07:13 [Thread-15] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:07:13 [Thread-15] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown initiated...
+2026-03-05 01:07:13 [Thread-15] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown completed.
+2026-03-05 01:07:13 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 18440 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:07:13 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:07:13 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.NullPointerException: Cannot read field "generatedClass" because "data" is null
+2026-03-05 01:07:13 [restartedMain] ERROR o.s.boot.SpringApplication - Application run failed
+java.lang.NullPointerException: Cannot read field "generatedClass" because "data" is null
+	at org.springframework.cglib.proxy.Enhancer.nextInstance(Enhancer.java:783)
+	at org.springframework.cglib.core.AbstractClassGenerator.create(AbstractClassGenerator.java:321)
+	at org.springframework.cglib.proxy.Enhancer.createHelper(Enhancer.java:562)
+	at org.springframework.cglib.proxy.Enhancer.createClass(Enhancer.java:407)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.createClass(ConfigurationClassEnhancer.java:138)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.enhance(ConfigurationClassEnhancer.java:109)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.enhanceConfigurationClasses(ConfigurationClassPostProcessor.java:533)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanFactory(ConfigurationClassPostProcessor.java:310)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:363)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:153)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:788)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:606)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
+	at org.example.fullstackrevconnect.FullStackRevConnectApplication.main(FullStackRevConnectApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+2026-03-05 01:07:16 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 18440 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:07:16 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:07:17 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:07:17 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 01:07:17 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-05 01:07:17 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 01:07:17 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Starting...
+2026-03-05 01:07:17 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2cf93dd5
+2026-03-05 01:07:17 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Start completed.
+2026-03-05 01:07:17 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 01:07:18 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-05 01:07:18 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6d8c3bce, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@711d1fbf, org.springframework.security.web.context.SecurityContextHolderFilter@7ef25be5, org.springframework.security.web.header.HeaderWriterFilter@39716ffb, org.springframework.web.filter.CorsFilter@34e8bc6c, org.springframework.security.web.authentication.logout.LogoutFilter@6c2e1474, org.example.fullstackrevconnect.common.security.JwtFilter@7753a86a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@f7b2397, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3253e5f9, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@56df8cf8, org.springframework.security.web.access.ExceptionTranslationFilter@7474a53, org.springframework.security.web.access.intercept.AuthorizationFilter@174ea37a]
+2026-03-05 01:07:19 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:07:19 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Started FullStackRevConnectApplication in 2.587 seconds (process running for 116.15)
+2026-03-05 01:09:41 [Thread-22] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:09:41 [Thread-22] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Shutdown initiated...
+2026-03-05 01:09:41 [Thread-22] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Shutdown completed.
+2026-03-05 01:09:41 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 18440 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:09:41 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:09:41 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.NullPointerException: Cannot read field "generatedClass" because "data" is null
+2026-03-05 01:09:41 [restartedMain] ERROR o.s.boot.SpringApplication - Application run failed
+java.lang.NullPointerException: Cannot read field "generatedClass" because "data" is null
+	at org.springframework.cglib.proxy.Enhancer.nextInstance(Enhancer.java:783)
+	at org.springframework.cglib.core.AbstractClassGenerator.create(AbstractClassGenerator.java:321)
+	at org.springframework.cglib.proxy.Enhancer.createHelper(Enhancer.java:562)
+	at org.springframework.cglib.proxy.Enhancer.createClass(Enhancer.java:407)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.createClass(ConfigurationClassEnhancer.java:138)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.enhance(ConfigurationClassEnhancer.java:109)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.enhanceConfigurationClasses(ConfigurationClassPostProcessor.java:533)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanFactory(ConfigurationClassPostProcessor.java:310)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:363)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:153)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:788)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:606)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
+	at org.example.fullstackrevconnect.FullStackRevConnectApplication.main(FullStackRevConnectApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+2026-03-05 01:09:45 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 18440 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:09:45 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:09:46 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:09:46 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 01:09:46 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-05 01:09:46 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 01:09:46 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Starting...
+2026-03-05 01:09:46 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3aa568a6
+2026-03-05 01:09:46 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Start completed.
+2026-03-05 01:09:46 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 01:09:47 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-05 01:09:48 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@522c0705, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7679b714, org.springframework.security.web.context.SecurityContextHolderFilter@6814c5f1, org.springframework.security.web.header.HeaderWriterFilter@41c37775, org.springframework.web.filter.CorsFilter@67cd04d0, org.springframework.security.web.authentication.logout.LogoutFilter@496da38f, org.example.fullstackrevconnect.common.security.JwtFilter@2caff54c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@15c83a03, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5dba79dd, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2f6d5eec, org.springframework.security.web.access.ExceptionTranslationFilter@58620b0c, org.springframework.security.web.access.intercept.AuthorizationFilter@13db667b]
+2026-03-05 01:09:48 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:09:48 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Started FullStackRevConnectApplication in 2.988 seconds (process running for 265.657)
+2026-03-05 01:10:01 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Shutdown initiated...
+2026-03-05 01:10:01 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-6 - Shutdown completed.
+2026-03-05 01:10:03 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 16944 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:10:03 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:10:06 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:10:06 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 01:10:06 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-05 01:10:06 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 01:10:06 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-05 01:10:07 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@540fd5d
+2026-03-05 01:10:07 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-05 01:10:07 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 01:10:10 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-05 01:10:11 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@365f6fb6, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@d8b56b6, org.springframework.security.web.context.SecurityContextHolderFilter@582789c7, org.springframework.security.web.header.HeaderWriterFilter@475435d, org.springframework.web.filter.CorsFilter@521dc1ee, org.springframework.security.web.authentication.logout.LogoutFilter@6ff8fb1f, org.example.fullstackrevconnect.common.security.JwtFilter@570cbc19, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@32d112cb, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7eba5f87, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@36fd0511, org.springframework.security.web.access.ExceptionTranslationFilter@68ceebfb, org.springframework.security.web.access.intercept.AuthorizationFilter@78b4efb6]
+2026-03-05 01:10:11 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:10:11 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Started FullStackRevConnectApplication in 8.482 seconds (process running for 9.2)
+2026-03-05 01:10:19 [Thread-5] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:10:19 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-05 01:10:19 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-05 01:10:19 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 16944 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:10:19 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:10:19 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:10:19 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 01:10:19 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-05 01:10:19 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 01:10:19 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-03-05 01:10:19 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@785bff4a
+2026-03-05 01:10:19 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-03-05 01:10:19 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 01:10:19 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-05 01:10:20 [restartedMain] WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 1fcb0bb8-7a71-4a35-9391-895aa126777f
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-05 01:10:20 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@165e832c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@41a8a17a, org.springframework.security.web.context.SecurityContextHolderFilter@393e894b, org.springframework.security.web.header.HeaderWriterFilter@42aa2364, org.springframework.web.filter.CorsFilter@d64a499, org.springframework.security.web.csrf.CsrfFilter@2447658d, org.springframework.security.web.authentication.logout.LogoutFilter@6d129bb8, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@5cd23ef1, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@3efaf1f4, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@55f8ab15, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@40930afa, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@26cae8ec, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2d584638, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@375d1565, org.springframework.security.web.access.ExceptionTranslationFilter@2d84d3ae, org.springframework.security.web.access.intercept.AuthorizationFilter@739d2a1e]
+2026-03-05 01:10:20 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:10:20 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Started FullStackRevConnectApplication in 0.741 seconds (process running for 17.587)
+2026-03-05 01:10:24 [Thread-7] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:10:24 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-03-05 01:10:24 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-03-05 01:10:24 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Starting FullStackRevConnectApplication using Java 17.0.11 with PID 16944 (D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect\target\classes started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:10:24 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:10:25 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:10:25 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-05 01:10:25 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-03-05 01:10:25 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-05 01:10:25 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Starting...
+2026-03-05 01:10:25 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7321725c
+2026-03-05 01:10:25 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Start completed.
+2026-03-05 01:10:25 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 01:10:27 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-05 01:10:28 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@71a10e41, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@46ef2eb2, org.springframework.security.web.context.SecurityContextHolderFilter@7e2b9938, org.springframework.security.web.header.HeaderWriterFilter@67e5e809, org.springframework.web.filter.CorsFilter@2982962, org.springframework.security.web.authentication.logout.LogoutFilter@39c1c700, org.example.fullstackrevconnect.common.security.JwtFilter@2d42cdcb, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6741ef56, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@53ec70d5, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2311ed53, org.springframework.security.web.access.ExceptionTranslationFilter@400e82e1, org.springframework.security.web.access.intercept.AuthorizationFilter@61481c0e]
+2026-03-05 01:10:28 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-05 01:10:28 [restartedMain] INFO  o.e.f.FullStackRevConnectApplication - Started FullStackRevConnectApplication in 4.256 seconds (process running for 26.331)
+2026-03-05 01:10:30 [main] INFO  o.e.f.FullStackRevConnectApplicationTests - Starting FullStackRevConnectApplicationTests using Java 17.0.11 with PID 30292 (started by mouni in D:\Revconnect Fullstack\RevConnect-FullStack-Final\FullStackRevConnect)
+2026-03-05 01:10:30 [main] INFO  o.e.f.FullStackRevConnectApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-03-05 01:10:39 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-05 01:10:40 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@484b5a21
+2026-03-05 01:10:40 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-05 01:10:41 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-05 01:10:51 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-05 01:10:54 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@73c842dc, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@253cbe79, org.springframework.security.web.context.SecurityContextHolderFilter@1d38ca2b, org.springframework.security.web.header.HeaderWriterFilter@7e913ef1, org.springframework.web.filter.CorsFilter@5e66d85d, org.springframework.security.web.authentication.logout.LogoutFilter@161a3085, org.example.fullstackrevconnect.common.security.JwtFilter@517fb2c3, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4be75a68, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@747d1e03, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1a6d072e, org.springframework.security.web.access.ExceptionTranslationFilter@27de073b, org.springframework.security.web.access.intercept.AuthorizationFilter@5bfd3d0]
+2026-03-05 01:10:57 [main] INFO  o.e.f.FullStackRevConnectApplicationTests - Started FullStackRevConnectApplicationTests in 27.172 seconds (process running for 29.356)
+2026-03-05 01:11:02 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-05 01:11:02 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
